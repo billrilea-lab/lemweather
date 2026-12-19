@@ -1,0 +1,12 @@
+# LemWeather run artifacts — never commit outputs or caches
+__pycache__/
+*.pyc
+cache/
+out/
+output/
+history/
+*.json
+!demo/frame_metrics.csv
+.env
+*.log
+.DS_Store
