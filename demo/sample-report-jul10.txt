@@ -1,0 +1,218 @@
+FULL WEATHER REPORT — DATE OF LOSS: JULY 10, 2026
+Claim presented: a Riverview, FL homeowner (names withheld in this demonstration copy)
+Property: a single-family home in Riverview, FL (street address withheld in this demonstration copy)
+Carrier: the carrier — Claim number withheld — Policy number withheld
+Policy period 02/17/2026–02/17/2027 (July 10, 2026 is inside the period)
+Peril: WIND (severe thunderstorm). Date of loss settled by the firm
+2026-11-13; claim presented on this date.
+Prepared 2026-12-12. Every fact carries its source. Measured facts,
+official records, and estimates are labeled as what they are.
+
+======================================================================
+VERDICT
+======================================================================
+PROVEN — the strongest documented storm day of the 2026 policy period
+at this address. Two Severe Thunderstorm Warnings covered the house;
+every reporting station in the ring measured 46–72.5 mph; the near
+station at 4.1 miles ran a verified storm ramp with 2.10 inches of
+rain; radar put a heavy storm core directly over the house at
+6:30 PM; and NOAA's final record (NCEI) already carries the event.
+ONE STANDING CAVEAT, carried through this whole report: the wind
+blew from the SOUTH, and the damage is reported on the NORTH-facing
+side. The weather is proven; the direction fight is the claim's
+known weakness and is stated wherever it matters.
+
+======================================================================
+THE EVENING, IN ORDER (all times Eastern)
+======================================================================
+~4:00 PM   First radar reflectivity reaches the house (IEM NEXRAD
+           walk, 2026-12-12: 1.4% of the house box at 4:00 PM,
+           28.5% by 4:30 PM).
+5:00 PM    Radar coverage over the house reaches 100%.
+6:15 PM    SEVERE THUNDERSTORM WARNING #1 covers the property,
+           to 6:45 PM — tagged 60 mph gusts, 0.75 in hail (NWS Tampa
+           Bay; warning layer of the firm's LemWeather sweep,
+           2026-11-12; warning text also printed in IHM Report #161776).
+6:30 PM    FAWN Balm (4.1 mi) peaks: 29.8 mph from the south
+           (15-min average) with 0.82 in of rain in that interval.
+           Radar heavy core over the house peaks in the same half
+           hour: 100% coverage, 77.8% heavy-core (2026-12-12 walk).
+6:45 PM    SEVERE THUNDERSTORM WARNING #2 covers the property,
+           to 7:15 PM — tagged 60 mph gusts (LemWeather sweep).
+6:35–7:21  The station ring peaks, south to southeast (table below).
+~7:00 PM   Closest measured gust to the house: 62 mph at personal
+           weather station KFLRIVER82, 5.4 mi north (IHM Wind Impact
+           Report #161776, written for this address).
+7:05 PM    NWS storm report: 72 mph gust at Tampa Executive Airport
+           (SPC archive; NCEI lists the same event at 6:05 PM on its
+           standard-time clock).
+Evening    Rain shield holds over the house on radar through the
+           10:00 PM sample; Balm's day total is 2.10 in.
+
+======================================================================
+1. WARNINGS — the strongest documentary layer (skill rule #1)
+======================================================================
+TWO Severe Thunderstorm Warnings covered the property on July 10,
+2026 — the ONLY warning-covered day of the entire policy period in
+the firm's sweep of 92 summer days:
+- 6:15–6:45 PM EDT, NWS Tampa Bay (Ruskin): 60 mph wind gusts,
+  0.75-inch hail; "expect damage to roofs, siding, and trees."
+- 6:45–7:15 PM EDT: 60 mph gusts (second warning, same storm).
+Sources: LemWeather Jul–Sep 2026 sweep warning layer (Dell run,
+2026-11-12, re-read for this report); IHM Wind Impact Report #161776
+prints the first warning verbatim and its narrative states the
+property was under severe thunderstorm warnings that evening.
+
+======================================================================
+2. MEASURED WIND — THE STATION RING
+======================================================================
+Re-pulled first-hand 2026-12-12 from the IEM ASOS archive, HOURLY +
+SPECIAL reports (report types 3+4 — the specials carry the peaks;
+an hourly-only pull understates this day, the known tool flaw).
+All gusts, all south sector, one evening window:
+
+- Tampa Executive KVDF — 72.5 mph from S (170°) at 7:15 PM — 16.5 mi
+- Tampa Intl KTPA      — 57.5 mph from SE (140°) at 7:14 PM — 19.6 mi
+  (54.1 mph SE at 6:53 PM before it)
+- Albert Whitted KSPG  — 54.1 mph from SE (120°) at 7:17 PM — 19.9 mi
+- MacDill KMCF         — 48.3 mph from ESE (110°) at 7:21 PM — SW of
+  the property
+- Plant City KPCM      — 46.0 mph from S (180°) at 6:55 PM — 18.5 mi
+- Peter O. Knight KTPF — no gust recorded that day (13.1 mi)
+Direction note: EVERY peak is from the south sector (110°–180°).
+
+NEAR STATION — FAWN Balm (Univ. of Florida/IFAS, station 350),
+4.1 mi ESE, from the saved full-year FAWN file re-read 2026-12-12:
+- Peak 15-minute interval 29.8 mph from S (183°) at 6:30 PM, in a
+  verified ramp: 23.3 (6:15) → 29.8 (6:30) → 27.5 (6:45) → 14.2 (7:00).
+- A FAWN interval is a 15-minute AVERAGE, not a gust — it proves a
+  real storm at the property's doorstep at the peak hour; the gusts
+  inside that interval were higher and are not quoted as a number.
+- Rain: 0.82 in inside the peak interval; 2.10 in for the day — the
+  wettest close-station day of the summer in the firm's sweep.
+
+CLOSEST MEASURED GUST — from the IHM Wind Impact Report #161776
+(Interactive Hail Maps, a vendor report prepared for this exact
+address, ordered for this claim; read first-hand from the firm's
+staged PDF copy):
+- KFLRIVER82 (personal weather station): 62 mph at ~7:00 PM, 5.4 mi
+  NORTH of the property — the closest measured damaging gust to
+  this house on any candidate date.
+- KFLAPOLL138: 49 mph at ~7:00 PM, 7.0 mi west.
+Figure discipline (from the firm's evidence sheet, kept): the 62 mph
+and the 72.5 mph are different stations at different distances —
+never quote one without its station and distance. The IHM report
+carries the vendor's own no-warranty disclaimer on its face; it
+agrees with the NWS and ASOS record above.
+
+======================================================================
+3. OFFICIAL STORM REPORTS — THREE ARCHIVES AGREE
+======================================================================
+- SPC (NOAA Storm Prediction Center, daily report file 260710,
+  pulled 2026-12-12): three wind reports within 30 mi — 72 mph at
+  Tampa Executive (16.9 mi, 7:05 PM), 58 mph at Steinbrenner Field
+  WeatherSTEM station (19.5 mi), 58 mph at Tampa Intl (19.9 mi).
+- NCEI STORM EVENTS (NOAA's final record; July 2026 is PUBLISHED —
+  checked in the 2026 bulk file, created 2026-11-19): two
+  Hillsborough County thunderstorm-wind events for Jul 10 —
+  Temple Terrace Jct, magnitude 63 (the KVDF 72 mph gust, narrative
+  cites the AWOS report), and Tampa Intl, magnitude 50 (narrative
+  cites the Steinbrenner Field WeatherSTEM 58 mph gust). No damage
+  dollars recorded on either. (NCEI magnitudes are in knots.)
+- HAIL: the warnings carried a 0.75 in radar-indicated hail tag;
+  the actual ground report was 0.5 in at Brandon, 9.9 mi away
+  (LemWeather sweep). NO hail was reported at the house.
+
+======================================================================
+4. RADAR — GOD'S EYE EXHIBIT (run fresh 2026-12-12)
+======================================================================
+IEM NEXRAD n0q composite, house center box, every 30 min from
+4:00 PM ET (full metrics in the evidence folder):
+- First reflectivity over the house ~4:00 PM; coverage 100% by 5:00 PM.
+- PEAK: 6:30 PM ET — coverage 100%, heavy-core colors over 77.8%
+  of the house box, the same reading the November control pass
+  produced. The core sits on the house inside the exact hour
+  the warnings and station peaks land.
+- Coverage stays 100% through the 10:00 PM sample (rain shield).
+Exhibits saved with this report (same-run rule) — included in
+this repository's demo folder:
+- radar_2026-07-10_2230Z_context.png — the wide frame, 6:30 PM ET:
+  the storm complex over Tampa Bay, house at center (REAL frame,
+  IEM archive — not a drawing).
+- radar_2026-07-10_2230Z_housebox.png — the house-box frame.
+- frame_metrics.csv — every sampled frame's numbers.
+Radar corroborates presence and timing; it does not measure wind.
+
+======================================================================
+5. THE HUMAN RECORD
+======================================================================
+- The insured's account on file: damage first NOTICED ~August 29,
+  2026; mold inspection (We Inspect) October 22, 2026. She has never
+  been asked about the July 10 evening storm by name — the gap is
+  named in §6.
+- the firm's basis for the date (2026-11-13, his evidence dig): the IHM
+  report written for this house naming 7/10/2026; a colleague's email
+  of 2026-11-13 ("7/10/26 DOL — let me know if that's the correct
+  DOL"); the firm's sweep ranking July 10 #1 of 92 days. Bill picked
+  July 10 on 2026-11-13 and declared it NON-EMERGENCY.
+- Independent public corroboration: Weather Underground's Tampa
+  Intl history for Jul 10 (firm's staged copy): 6:53 PM gust 54 SSE,
+  7:14 PM gust 58 SE, temperature 92°F → 73°F across the passage.
+
+======================================================================
+6. HONEST LIMITS — READ BEFORE QUOTING ANY OF THIS
+======================================================================
+1. DIRECTION. All measured wind is from the SOUTH sector; the
+   damage is reported on the NORTH-facing side. A south wind loads
+   the south face and works the north slope by suction; the
+   carrier's expert will argue the loading direction. the firm's own
+   note (his hypothesis, not a measurement): the lake ~20 ft north
+   of the house could wrap gusts onto the north side. This caveat
+   has stood on the file since 2026-11-12 and stands here.
+2. NOTHING WAS MEASURED AT THE HOUSE. Closest gust: 62 mph at
+   5.4 mi (a personal station). Closest official-grade reader
+   (Balm, 4.1 mi) records averages, not gusts. Wind at the roof is
+   an inference — the strongest inference of any candidate date,
+   and still an inference. Property figures are ESTIMATES built
+   from the named stations, never measurements at the house.
+3. THE 7-WEEK GAP. Damage noticed ~Aug 29 is ~7 weeks after Jul 10.
+   A slow leak into the Oct 22 mold finding fits; the carrier will
+   ask why a storm this strong produced no earlier call or repair.
+   Nothing in the weather record answers that — only the insured's
+   account or a dated record between Jul 10 and Aug 29 can.
+4. THE WE INSPECT REPORT (Oct 22) IS STILL UNREAD. It exists as
+   links in forwarded firm mail. If it dates or patterns the roof
+   damage, it can move this claim more than any weather table.
+5. POLICY FIGHTS ON CAUSATION. The policy carries a roof-limitation
+   endorsement, a $10,000 Limited Water endorsement, and an
+   Existing Damage Exclusion endorsement — expect "wear /
+   deterioration / pre-existing" regardless of the date's strength.
+   AOP deductible $2,500 applies (thunderstorm, not hurricane).
+6. TOOL NOTE. A fresh LemWeather engine run was attempted for this
+   report on 2026-12-12; the Dell was unreachable on both routes
+   (tried twice, per the standing rule), so no new engine verdict
+   is claimed. The engine's recorded verdict stands from its
+   2026-11-12 sweep (updated engine, FAWN layer in): July 10
+   PROVEN, rank #1 of 92 days, score 40.7 — re-confirmed identical
+   after the QC-guard re-run. Everything else in this report was
+   pulled or re-read first-hand today.
+
+======================================================================
+SOURCES (accessed or re-read 2026-12-12 unless dated)
+======================================================================
+- IEM ASOS archive, hourly + special reports, stations KVDF, KTPA,
+  KTPF, KPCM, KSPG, KMCF (mesonet.agron.iastate.edu)
+- FAWN station 350 (Balm) full-year file, firm's saved copy
+  (fawn.ifas.ufl.edu data)
+- SPC daily storm reports, file 260710 (spc.noaa.gov/climo/reports/)
+- NCEI Storm Events bulk file, 2026, created 2026-11-19
+  (ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/)
+- IEM NEXRAD n0q WMS archive (radar walk + exhibits, this report)
+- LemWeather Jul–Sep 2026 DOL Sweep + July Window Weather Check
+  (firm files, 2026-11-12) — warning layer, engine verdict
+- IHM Wind Impact Report #161776 (Interactive Hail Maps, 2026-11-13,
+  firm's staged PDF) — KFLRIVER82 / KFLAPOLL138 readings
+- Firm July 10 DOL Evidence Sheet (firm file, 2026-11-13) —
+  warning texts, WU history, colleague email, figure discipline
+
+— End of report —
