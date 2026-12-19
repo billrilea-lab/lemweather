@@ -1,5 +1,5 @@
 """
-LemWeather Desk - claim weather engine (runs only on Bill's PC, never on the public site).
+LemWeather - claim weather engine, by LemDev.com.
 
 Given an address, a date of loss and a look-back window, it pulls PUBLIC government weather data:
   - NWS storm-based warnings whose drawn warning area covers the property (Iowa Environmental Mesonet archive)

@@ -10,3 +10,6 @@ history/
 .env
 *.log
 .DS_Store
+
+# local audit record, not published
+SCRUB-LOG.txt
