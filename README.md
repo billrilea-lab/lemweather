@@ -132,8 +132,8 @@ See `demo/`:
 MIT — see `LICENSE`. Free to use, copy, modify, and sell, with the
 copyright notice kept. Published by [LemDev](https://lemdev.com).
 Done-for-you date-of-loss reports and support are available from
-the publisher for firms that would rather not run it themselves. —
-contact **desk@lemdev.com**.
+the publisher for firms that would rather not run it themselves —
+contact **help@lemdev.com**.
 
 ## Status
 
