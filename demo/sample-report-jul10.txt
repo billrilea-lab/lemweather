@@ -153,7 +153,7 @@ Radar corroborates presence and timing; it does not measure wind.
 - the firm's basis for the date (2026-11-13, his evidence dig): the IHM
   report written for this house naming 7/10/2026; a colleague's email
   of 2026-11-13 ("7/10/26 DOL — let me know if that's the correct
-  DOL"); the firm's sweep ranking July 10 #1 of 92 days. Bill picked
+  DOL"); the firm's sweep ranking July 10 #1 of 92 days. The firm picked
   July 10 on 2026-11-13 and declared it NON-EMERGENCY.
 - Independent public corroboration: Weather Underground's Tampa
   Intl history for Jul 10 (firm's staged copy): 6:53 PM gust 54 SSE,
