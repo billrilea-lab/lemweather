@@ -2,12 +2,12 @@
 
 **The case:** a Riverview, FL homeowner's wind claim. The insured noticed roof damage in late August 2026; no storm date was on paper. LemWeather tested every candidate date against the public record and the claim was presented with a date of loss of **July 10, 2026**. Client name, street address, coordinates, claim and policy numbers are withheld in this copy. The full named case file stays inside the firm.
 
-**Status words used below:** LIVE = running on the firm's engine of record today · BENCH-PROVEN, NOT DEPLOYED = built and proven with real output, waiting on one install · NOT BUILT = does not exist yet.
+**Status words used below:** LIVE = running on the firm's engine of record today · NOT BUILT = does not exist yet.
 
 ## What the buyer receives, step by step
 
 1. **The question goes in** — property address, claimed date, and a window around it (every candidate date is tested, not just the leading one). **LIVE**
-2. **Warnings first** — every NWS storm-based warning whose drawn area covers the property. On this case: **two Severe Thunderstorm Warnings covered the house on Jul 10, 2026 (6:15–6:45 PM and 6:45–7:15 PM, tagged 60 mph gusts)** — the only warning-covered day of the whole policy period. **LIVE**
+2. **Warnings first** — every NWS storm-based warning whose drawn area covers the property. On this case: **two Severe Thunderstorm Warnings covered the house on Jul 10, 2026 (6:15–6:45 PM and 6:45–7:15 PM, tagged 60 mph gusts)** — the only warning-covered day in the whole tested window. **LIVE**
 3. **Statements too** — NWS Special Weather Statements, polygon-tested, labeled advisory-only (a statement alone never proves a date). **LIVE**
 4. **The station ring** — every reporting station around the property, hourly **plus SPECIAL** reports (the specials carry the peaks), each with distance, peak, and time. This case: Tampa Executive **72.5 mph S at 7:15 PM** (16.5 mi), Tampa Intl 57.5, Albert Whitted 54.1, MacDill 48.3, Plant City 46.0 — one evening, one direction sector, five stations agreeing. **LIVE**
 5. **The near station** — FAWN Balm, 4.1 miles away (the airports sit 13–20 miles out): a verified storm ramp peaking 6:30 PM with **2.10 inches of rain** for the day. Interval averages are labeled averages, never dressed up as gusts. **LIVE**
